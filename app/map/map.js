@@ -24,22 +24,26 @@
       return groups;
     }
     const markerBySlug=new Map();
+    const precisionFilter=document.getElementById('precision');
+    const organiserPin=race=>race.precision==='organiser location';
+    const confidence=race=>organiserPin(race)?'Organiser directions pin; check whether it marks the precise start.':'Approximate area pin, not the start: '+race.label;
     for(const race of races){
-      const marker=L.marker([race.lat,race.lon]);const wrap=document.createElement('div');
+      const icon=L.divIcon({className:'race-map-pin',html:'<span aria-hidden="true" class="map-pin-dot '+(organiserPin(race)?'official':'approx')+'"></span>',iconSize:[16,16]});
+      const marker=L.marker([race.lat,race.lon],{icon,keyboard:true,title:race.name+' · '+confidence(race)});const wrap=document.createElement('div');
       const title=document.createElement('strong');title.textContent=race.name;wrap.append(title,document.createElement('br'));
       const detail=document.createElement('span');detail.textContent=`${race.date} · ${race.distance} · ${race.place}`;wrap.append(detail,document.createElement('br'));
-      const precision=document.createElement('small');precision.textContent=race.precision==='organiser location'?'Organizer directions location; check final start instructions':`Approximate pin: ${race.label}`;wrap.append(precision,document.createElement('br'));
+      const precision=document.createElement('small');precision.textContent=confidence(race);wrap.append(precision,document.createElement('br'));
       const link=document.createElement('a');link.href=`/races/${encodeURIComponent(race.slug)}/`;link.textContent='Open race profile →';wrap.append(link);
       marker.bindPopup(wrap);markerBySlug.set(race.slug,marker);
     }
     function render(){
-      const term=search.value.trim().toLocaleLowerCase('en-GB');const matched=races.filter(r=>(!term||`${r.name} ${r.place} ${r.date} ${r.distance}`.toLocaleLowerCase('en-GB').includes(term))&&(!nation.value||r.nation===nation.value)&&(!type.value||r.type===type.value)&&(!distance.value||distanceGroups(r.distance,r.name).includes(distance.value))&&(!month.value||(month.value==='unknown'?!r.dateMonth:r.dateMonth===month.value)));
+      const term=search.value.trim().toLocaleLowerCase('en-GB');const matched=races.filter(r=>(!term||`${r.name} ${r.place} ${r.date} ${r.distance}`.toLocaleLowerCase('en-GB').includes(term))&&(!nation.value||r.nation===nation.value)&&(!type.value||r.type===type.value)&&(!precisionFilter?.value||(precisionFilter.value==='official' ? organiserPin(r):!organiserPin(r)))&&(!distance.value||distanceGroups(r.distance,r.name).includes(distance.value))&&(!month.value||(month.value==='unknown'?!r.dateMonth:r.dateMonth===month.value)));
       cluster.clearLayers();cluster.addLayers(matched.map(r=>markerBySlug.get(r.slug)));
       count.textContent=`Showing ${matched.length} of ${races.length} races. Select a pin to open its race profile.`;
-      results.replaceChildren();const ul=document.createElement('ul');for(const race of matched.slice(0,80)){const li=document.createElement('li'),a=document.createElement('a');a.href=`/races/${encodeURIComponent(race.slug)}/`;a.textContent=`${race.name} · ${race.distance} · ${race.date}`;li.append(a);ul.append(li)}results.append(ul);
+      results.replaceChildren();const ul=document.createElement('ul');for(const race of matched.slice(0,80)){const li=document.createElement('li'),a=document.createElement('a');a.href=`/races/${encodeURIComponent(race.slug)}/`;a.textContent=`${race.name} · ${race.distance} · ${race.date}`;const tag=document.createElement('small');tag.textContent=' · '+(organiserPin(race)?'Organiser directions':'Approximate area');li.append(a,tag);ul.append(li)}results.append(ul);
       if(matched.length&&matched.length<races.length){const bounds=L.latLngBounds(matched.map(r=>[r.lat,r.lon]));map.fitBounds(bounds.pad(.12),{maxZoom:11});}
     }
-    for(const input of [search,nation,type,distance,month])input.addEventListener(input===search?'input':'change',render);
+    for(const input of [search,nation,type,distance,month,precisionFilter].filter(Boolean))input.addEventListener(input===search?'input':'change',render);
     const selected=new URLSearchParams(location.search).get('race');
     if(selected&&markerBySlug.has(selected)){
       const race=races.find(r=>r.slug===selected);search.value=race.name;render();map.setView([race.lat,race.lon],12);cluster.zoomToShowLayer(markerBySlug.get(selected),()=>markerBySlug.get(selected).openPopup());

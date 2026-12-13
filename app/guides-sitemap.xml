@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://www.racedaycompare.company/guides/flat-half-marathons/</loc><priority>0.6</priority></url>
-<url><loc>https://www.racedaycompare.company/guides/first-half-marathons/</loc><priority>0.6</priority></url>
-<url><loc>https://www.racedaycompare.company/guides/trail-ultras-with-cutoffs/</loc><priority>0.6</priority></url>
-<url><loc>https://www.racedaycompare.company/guides/races-with-travel-information/</loc><priority>0.6</priority></url>
-<url><loc>https://www.racedaycompare.company/guides/welsh-trail-races/</loc><priority>0.6</priority></url>
-<url><loc>https://www.racedaycompare.company/guides/northern-ireland-races/</loc><priority>0.6</priority></url>
+<url><loc>https://www.racedaycompare.company/guides/first-50k-ultras/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/first-half-marathons/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/flat-half-marathons/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/london-5ks-by-train/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/northern-ireland-races/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/race-cutoff-calculator/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/race-to-the-stones-formats/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/races-with-travel-information/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/trail-ultras-with-cutoffs/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://www.racedaycompare.company/guides/welsh-trail-races/</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>
