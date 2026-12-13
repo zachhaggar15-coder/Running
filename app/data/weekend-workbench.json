@@ -1,0 +1,307 @@
+{
+  "checked": "2026-12-13",
+  "sources": {
+    "swansea": "https://www.swanseahalfmarathon.co.uk/",
+    "swanseaEntry": "https://www.swanseahalfmarathon.co.uk/faqs/when-do-entries-close/",
+    "swanseaFaq": "https://www.swanseahalfmarathon.co.uk/faqs/",
+    "swanseaTransfer": "https://www.swanseahalfmarathon.co.uk/faqs/am-i-able-to-transfer-my-place-to-someone-else/",
+    "swanseaRules": "https://www.swanseahalfmarathon.co.uk/race-rules/",
+    "aims": "https://aims-worldrunning.org/races/10119.html",
+    "ealing": "https://ealinghalfmarathon.com/races/half-marathon",
+    "ealingWeekend": "https://ealinghalfmarathon.com/races",
+    "bacchus": "https://www.run-bacchus.com/",
+    "hh": "https://www.centurionrunning.com/races/hundred-hills-50km-2027",
+    "hhPolicy": "https://www.centurionrunning.com/races/hundred-hills-50km-2027/section/register",
+    "hhStations": "https://www.centurionrunning.com/races/hundred-hills-50km-2027/aidstations",
+    "olympic": "https://www.runthrough.co.uk/event/queen-elizabeth-olympic-park-5k-10k-january-2027",
+    "wimbledon": "https://www.runthrough.co.uk/event/wimbledon-common-5k-10k-christmas-run-december-2026",
+    "maverick": "https://www.maverick-race.com/products/2027/2027-05-22",
+    "stones": "https://www.thresholdtrailseries.com/race-to-the-stones/the-route/",
+    "railSutton": "https://www.nationalrail.co.uk/engineering-works/sutton-area-20261220/",
+    "railBrentford": "https://www.nationalrail.co.uk/engineering-works/brentford-20-dec-20261220/",
+    "railJourney": "https://www.nationalrail.co.uk/journey-planner/",
+    "hhGpx": "https://centurionrunning.s3-eu-west-1.amazonaws.com/races/gpx/24aac1a005f96c4d5d49c4c00c8a881f.gpx",
+    "olympic10gpx": "https://www.runthrough.co.uk/api/gpx/768"
+  },
+  "events": [
+    {
+      "id": "wimbledon-2026",
+      "name": "Wimbledon Common Christmas 5K/10K",
+      "date": "2026-12-20",
+      "slug": "wimbledon-common-trail-5k-10k-christmas-run-december-2026-20261220",
+      "source": "wimbledon",
+      "note": "Use the current 2026 joining instructions to confirm the specific start and pack-collection time. Avoid mixing this edition with the December 2027 listing.",
+      "region": "London"
+    },
+    {
+      "id": "olympic-2027",
+      "name": "Queen Elizabeth Olympic Park 5K/10K",
+      "date": "2027-01-16",
+      "slug": "queen-elizabeth-olympic-park-5k-10k-january-2027-20270116",
+      "source": "olympic",
+      "note": "North Park, 1A Honour Lea Avenue, E20 1DY; the published race schedule currently lists 09:30 for both distances.",
+      "region": "London"
+    },
+    {
+      "id": "hh-2027",
+      "name": "Hundred Hills 50km",
+      "date": "2027-03-20",
+      "slug": "hundred-hills-50km",
+      "source": "hh",
+      "note": "Stonor Park; separate 08:45 and 09:00 waves and intermediate cut-offs.",
+      "region": "Chilterns"
+    },
+    {
+      "id": "swansea-2027",
+      "name": "Swansea Half Marathon",
+      "date": "2027-03-21",
+      "source": "swansea",
+      "note": "A four-hour overall limit and a separate 1h53m checkpoint at 10 km. The reviewed 2027 FAQ confirms the limits, not express walker participation.",
+      "region": "South Wales"
+    },
+    {
+      "id": "maverick-2027",
+      "name": "Maverick Cotswolds Ultra",
+      "date": "2027-05-22",
+      "slug": "maverick-cotswolds-trail",
+      "source": "maverick",
+      "note": "Ultra title says 50 km; the 2027 checkpoint table places the finish at 51 km. Verify final route distance.",
+      "region": "Cotswolds"
+    },
+    {
+      "id": "stones-2027",
+      "name": "Race to the Stones",
+      "date": "2027-07-10",
+      "last": "2027-07-11",
+      "slug": "race-to-the-stones",
+      "source": "stones",
+      "note": "10–11 July. Pick a format before applying the published stages, cut-offs or transport.",
+      "region": "Ridgeway"
+    },
+    {
+      "id": "bacchus-2027",
+      "name": "Bacchus Wine Half Marathon",
+      "date": "2027-09-12",
+      "source": "bacchus",
+      "note": "Organizer describes tail walkers and no hard finish cut-off; published support target is 15:00, with wave starts from 09:30.",
+      "region": "Surrey"
+    },
+    {
+      "id": "ealing-2027",
+      "name": "Ealing Half Marathon",
+      "date": "2027-09-26",
+      "source": "ealing",
+      "note": "The event weekend welcomes walkers; the half marathon has its own three-hour limit. Do not assume the shorter events’ rules apply.",
+      "region": "London"
+    }
+  ],
+  "deadlines": [
+    [
+      "2027-01-31",
+      "Swansea general entries close unless capacity is reached earlier.",
+      "swanseaEntry"
+    ],
+    [
+      "2027-01-31",
+      "Swansea runner-to-runner official transfer deadline. Use the organiser process.",
+      "swanseaTransfer"
+    ],
+    [
+      "2027-03-17",
+      "Swansea one-time deferral request deadline.",
+      "swanseaFaq"
+    ],
+    [
+      "2027-03-20",
+      "Hundred Hills event day. For the withdrawal and refund window, use the organiser’s four-week rule and confirm the exact Friday/time; it is not an inferred calendar deadline.",
+      "hhPolicy"
+    ]
+  ],
+  "policy": [
+    [
+      "Swansea Half 2027",
+      "Original booking is not refunded when an organiser transfer is used; official person-to-person transfer deadline is 31 January. Deferral may be requested once, by 17 March. Verify full exceptions and fees before deciding.",
+      "swanseaFaq"
+    ],
+    [
+      "Hundred Hills 50km 2027",
+      "The organiser’s normal window offers a refund less 30% or a 2028 deferral with a 15% fee and any price difference. Within four weeks the standard refund and deferral options end; confirm the exact boundary and exceptions. Person-to-person transfer not asserted.",
+      "hhPolicy"
+    ]
+  ],
+  "walk": [
+    [
+      "Bacchus Wine Half",
+      "2027-09-12",
+      "Organiser describes tail walkers and no hard finish cut-off; planning target is to be off course by 15:00. Confirm your wave and support arrangements.",
+      "bacchus"
+    ],
+    [
+      "Ealing Half",
+      "2027-09-26",
+      "The organiser’s event programme welcomes walking; the exact half has a published three-hour cutoff. That averages about 8:32/km and may rule out steady walking. Ask about any intermediate deadline before entering.",
+      "ealing"
+    ]
+  ],
+  "segments": [
+    [
+      "Race to the Stones 100 km two-day",
+      "Saturday: first 50 km to Lattin Down",
+      "720 m",
+      "Ridgeway and Thames Valley trail",
+      "stones"
+    ],
+    [
+      "Race to the Stones 100 km two-day",
+      "Sunday: second 50 km to Avebury",
+      "630 m",
+      "Ridgeway ridgeline trail",
+      "stones"
+    ]
+  ],
+  "aid": [
+    {
+      "event": "Hundred Hills 50 km",
+      "date": "2027-03-20",
+      "unit": "mi",
+      "positions": [
+        0,
+        6.6,
+        11.1,
+        14.5,
+        20,
+        25.7,
+        31.1
+      ],
+      "source": "hhStations"
+    },
+    {
+      "event": "Maverick Cotswolds Ultra",
+      "date": "2027-05-22",
+      "unit": "km",
+      "positions": [
+        0,
+        9,
+        16,
+        27.5,
+        41,
+        51
+      ],
+      "source": "maverick"
+    }
+  ],
+  "gpx": [
+    [
+      "Hundred Hills — 50 km",
+      "2027-03-20",
+      "hh",
+      "hhGpx"
+    ],
+    [
+      "Olympic Park — 10 km only",
+      "2027-01-16",
+      "olympic",
+      "olympic10gpx"
+    ]
+  ],
+  "rules": [
+    [
+      "Olympic Park 5K/10K",
+      "2027-01-16",
+      "Not confirmed here",
+      "Not confirmed here",
+      "Organiser welcomes buggy runners",
+      "Not confirmed here",
+      "olympic"
+    ],
+    [
+      "Wimbledon Christmas 5K/10K",
+      "2026-12-20",
+      "Not confirmed here",
+      "No running with dogs; lead-only for spectators in the village",
+      "Organiser says the terrain is unsuitable",
+      "Not confirmed here",
+      "wimbledon"
+    ]
+  ],
+  "credentials": [
+    [
+      "Ealing Half 2027",
+      "Organiser states UKA-registered course; an independent 2027 measurement certificate was not checked.",
+      "ealing",
+      "Organiser statement"
+    ],
+    [
+      "Swansea Half 2027",
+      "AIMS lists this edition. Its organiser says the 2027 licence and measurement document will be added when received.",
+      "aims",
+      "AIMS listing, not a certificate"
+    ],
+    [
+      "Hundred Hills 50 km 2027",
+      "Organiser describes a UK Athletics permit through TRA, with permit number TBC. This is not a road course measurement badge.",
+      "hh",
+      "Permit number pending"
+    ]
+  ],
+  "access": [
+    [
+      "Olympic Park 5K/10K",
+      "2027-01-16",
+      "Buggy runners and wheelchair athletes welcomed. Stratford and Stratford International are described as step-free from entrance to platform; the exact station-to-start route and accessible toilets remain unverified here.",
+      "olympic"
+    ],
+    [
+      "Wimbledon Christmas 5K/10K",
+      "2026-12-20",
+      "Organiser says terrain is unsuitable for buggy runners or wheelchair athletes. It does not establish spectator accessibility; confirm facilities and route directly.",
+      "wimbledon"
+    ]
+  ],
+  "crew": [
+    [
+      "Olympic Park 5K/10K",
+      "Event village is the organiser’s suggested spectator spot for start, finish and passing laps. Pick a private meeting point nearby.",
+      "olympic"
+    ],
+    [
+      "Hundred Hills 50 km",
+      "Organiser prohibits crews on the course. Arrange a compliant meeting at the start/finish and check spectator access in the final guide.",
+      "hh"
+    ]
+  ],
+  "rail": [
+    [
+      "2026-12-20",
+      "Sutton-area closure",
+      "National Rail lists no trains via Sutton and notes London Buses between Streatham or Wimbledon and Sutton. Relevant if your Wimbledon journey normally uses that corridor; not a statement that Wimbledon station is closed.",
+      "railSutton"
+    ],
+    [
+      "2026-12-20",
+      "Brentford engineering works",
+      "London Waterloo–Woking trains are diverted via Richmond and Twickenham on this date. Check whether your own Wimbledon connection is affected.",
+      "railBrentford"
+    ]
+  ],
+  "clubs": [
+    [
+      "London training group: short race options",
+      "Independent editorial list; not supplied by or affiliated with a club.",
+      [
+        "olympic-2027",
+        "wimbledon-2026",
+        "ealing-2027"
+      ]
+    ],
+    [
+      "Hilly trail progression: first 50 km choices",
+      "Independent editorial list; check checkpoints and travel before calling either suitable.",
+      [
+        "hh-2027",
+        "maverick-2027",
+        "stones-2027"
+      ]
+    ]
+  ]
+}
