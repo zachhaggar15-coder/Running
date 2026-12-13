@@ -1,0 +1,20 @@
+:root{color-scheme:light;--ink:#07140f;--soft:#415148;--line:#849088;--accent:#a9361c;--paper:#eef1ed}
+*{box-sizing:border-box}
+body.planning{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+.planning header,.planning main,.planning footer{width:min(100% - 2rem,68rem);margin:0 auto}
+.planning header{display:flex;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line)}
+.planning main{padding:1.5rem 0}.planning footer{border-top:1px solid var(--line);padding:1rem 0 2rem;color:var(--soft)}
+.planning a{color:var(--accent);text-underline-offset:2px}
+.planning h1{max-width:22ch;font-size:clamp(2rem,5vw,4rem);line-height:1.05;margin:.5rem 0 1rem}
+.planning h2{line-height:1.22}.planning .intro{max-width:66ch;font-size:1.12rem}.planning .meta{font-size:.93rem;color:var(--soft)}
+.planning .note,.planning form,.planning .cards article,.planning details{padding:1rem 1.25rem;background:white;border:1px solid var(--line);margin:1rem 0}
+.planning .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;margin:1rem 0}
+.planning .cards article{margin:0}.planning .cards h2{font-size:1.2rem;margin:0}.planning .cards dl{margin:.5rem 0}.planning dt{font-weight:700}.planning dd{margin:0 0 .6rem}
+.planning .table-wrap{overflow-x:auto;margin:1rem 0}.planning table{border-collapse:collapse;width:100%;min-width:28rem;background:white}.planning caption{text-align:left;font-weight:700;padding:.6rem 0}
+.planning th,.planning td{padding:.65rem .75rem;border:1px solid var(--line);text-align:left;vertical-align:top}.planning th{background:#deebe3}
+.planning label{display:block;margin:.4rem 0;font-weight:600}.planning input:not([type=checkbox]),.planning select,.planning button{display:block;width:min(100%,40rem);padding:.55rem;margin:.25rem 0 .7rem;font:inherit}.planning input,.planning select{border:1px solid var(--line)}.planning button{background:var(--accent);color:white;border:0;cursor:pointer;font-weight:700}.planning button:disabled{opacity:.6;cursor:default}
+.planning .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.5rem 1rem}.planning summary{cursor:pointer;font-weight:700}.planning output{display:block;min-height:1.6rem;font-weight:650}
+.planning :focus-visible,.race-planning-link :focus-visible{outline:3px solid #174d45;outline-offset:3px}
+.race-planning-link{padding:.65rem .9rem;margin:1rem 0;border-left:3px solid #a9361c;background:#fff}
+.race-planning-link b{display:block}
+.map-legend{display:flex;flex-wrap:wrap;gap:.45rem 1rem;list-style:none;padding:0}.map-pin-dot{width:1rem;height:1rem;border-radius:50%;border:2px solid white;box-shadow:0 0 0 1px #33463d;display:inline-block;vertical-align:middle;margin-right:.4rem}.map-pin-dot.official{background:#176657}.map-pin-dot.approx{background:#8e4b25}
