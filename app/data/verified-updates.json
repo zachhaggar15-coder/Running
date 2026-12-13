@@ -81,11 +81,12 @@
     "researchSource": "https://www.maverick-race.com/products/the-maverick-peak-district-trail-run-2027"
   },
   "race-to-the-stones": {
-    "course": "The Ridgeway routes offer 50km and 100km choices, with approximately 1,350m of gain on the full 100km. The 50km variants cover different halves of the course.",
-    "start": "Distance-specific start points and times differ; use the 2027 route page and eventual participant guide before travel.",
-    "rules": "Choose the 50km variant and non-stop or two-day 100km format before comparing cut-offs and travel. The organiser marks the route.",
-    "transport": "Point-to-point options require a finish plan; organiser shuttles can be booked separately.",
-    "researchSource": "https://www.thresholdtrailseries.com/race-to-the-stones/the-route/"
+    "course": "The 100km crosses the Ridgeway to Avebury. Saturday’s Thames Valley 50km ends at Lattin Down basecamp; Sunday’s Ridgeline 50km starts there and finishes at Avebury.",
+    "elevation": "1,350m ascent over the full 100km; not a figure for either 50km leg.",
+    "cutoff": "The route guide lists 30+ hours nonstop and 15+ hours per day for the two-day format, but the event overview says 25+ hours without naming a format. Confirm your 2027 wave and checkpoint deadlines before entering.",
+    "transport": "The start and finish can differ. The organiser lists paid parking at the start and finish; check your package and final guide for shuttle booking and pickup details before arranging rail travel.",
+    "researchSource": "https://www.thresholdtrailseries.com/race-to-the-stones/the-route/",
+    "checkedAt": "2026-12-13"
   },
   "alloa-half-marathon": {
     "course": "13.1-mile road race through Alloa and the Hillfoots; 2027 traffic arrangements remain subject to final approval.",
@@ -163,5 +164,20 @@
     "start": "Event programme is scheduled for September 2027; exact race starts and registration depend on format.",
     "rules": "The organiser says details of 2027 formats and registration are pending. Do not rely on previous-edition routes or kit lists.",
     "researchSource": "https://skylinescotland.utmb.world/skyline-scotland-by-utmb-2027"
+  },
+  "wimbledon-common-trail-5k-10k-christmas-run-december-2027-20271219": {
+    "course": "Rolling mixed-surface paths, including gravel and tarmac. The numeric 5km ascent on the event page conflicts with the route description, so it is not a confirmed flat course.",
+    "start": "Use the 5km/10km address and wave in the organiser’s final instructions. Its event page also contains directions for a separate half-marathon venue and conflicting schedule copy.",
+    "transport": "No dedicated event parking is listed. Check your route to the confirmed 5km/10km start; do not use the buses or venue under the half-marathon heading by default.",
+    "facilities": "Bag drop, village toilets and finish water are listed. The on-course water point is listed for the 10km.",
+    "checkedAt": "2026-12-13"
+  },
+  "queen-elizabeth-olympic-park-5k-10k-january-2027-20270116": {
+    "course": "The distances share parts of the park route before splitting and rejoining. Follow signs for your distance; the park stays open to other visitors.",
+    "elevation": "35m ascent on the organiser’s 10km route; 5km ascent not confirmed.",
+    "start": "Both distances are scheduled for 09:30. The organiser lists 1A Honour Lea Avenue, London E20 1DY, in North Park, with the village opening at 08:00.",
+    "transport": "The organiser lists step-free access from entrance to platform at Stratford and Stratford International. Hackney Wick is another park entrance; paid parking is at Westfield Stratford City.",
+    "facilities": "Bag drop is listed in Room B at the Timber Lodge Cage.",
+    "checkedAt": "2026-12-13"
   }
 }
