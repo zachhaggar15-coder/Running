@@ -1,0 +1,7 @@
+.workbench-nav{display:flex;flex-wrap:wrap;gap:.55rem 1rem;list-style:none;padding:0}
+.workbench-nav li{margin:0}.planning main>section{border-top:1px solid var(--line);margin:1.8rem 0;padding-top:1rem;scroll-margin-top:1rem}
+.planning fieldset{min-inline-size:0;padding:1rem;border:1px solid var(--line);margin:1.2rem 0;background:#fff}
+.planning legend{font-weight:750;padding:0 .35rem}.planning textarea{display:block;width:min(100%,40rem);font:inherit;padding:.5rem;margin:.3rem 0 .8rem;border:1px solid var(--line)}
+.planning .workbench-list{padding-left:1.3rem}.planning .workbench-list li{margin:.5rem 0;overflow-wrap:anywhere}.planning .workbench-list button{display:inline-block;width:auto;margin-left:.4rem;padding:.18rem .4rem;font-size:.86rem}
+.planning .badge{display:inline-block;border:1px solid #65746b;background:#deebe3;padding:.12rem .35rem;font-size:.9rem}
+.planning td,.planning th{min-width:7rem}
